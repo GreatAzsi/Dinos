@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Dino
+namespace Dinos
 {
     internal class Dino
     {
@@ -58,6 +58,7 @@ namespace Dino
             if (adopted == true) {
              name = newName;
             }
+        
         }
     }
 }

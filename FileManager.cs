@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Dino
+namespace Dinos
 {
     internal class FileManager
     {
@@ -13,7 +13,7 @@ namespace Dino
             List<Dino> dinos = new List<Dino>();
             try
             {
-                foreach (string line in File.ReadAllLines(fileName, Encoding.UTF8))
+                foreach (string line in File.ReadAllLines(fileName, Encoding.UTF8).Skip(1))
                 {
                     dinos.Add(new Dino(line.Split(';')));
                 }
